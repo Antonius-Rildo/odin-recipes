@@ -1,0 +1,44 @@
+/* 1. MANTRA SAKTI (Box Model) - Supaya ukuran konsisten */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: burlywood;
+    font-family: sans-serif; /* Supaya tulisan lebih modern */
+}
+
+h1 {
+    color: darkred;
+    text-align: center;
+}
+
+/* --- TANTANGAN PROFIL KOKI (Ilmu Specificity & Descendant) --- */
+
+/* Class: Kotak Profil */
+.kotak-profil {
+    background-color: #f0f0f0; /* Abu-abu muda */
+    border: 2px solid black;
+    padding: 20px;       /* Jarak isi ke bingkai */
+    margin-top: 50px;    /* Jarak dari resep ke profil */
+    width: 400px;        /* Lebar kotak */
+    margin-left: auto;   /* Trik tengahin kotak (Kiri Auto) */
+    margin-right: auto;  /* Trik tengahin kotak (Kanan Auto) */
+}
+
+/* ID: Nama Koki (Pangkat Jendral - Pasti Menang) */
+#nama-koki {
+    color: darkblue;
+    text-align: center;
+}
+
+/* Descendant Selector: Cari li di dalam .kotak-profil */
+.kotak-profil li {
+    color: green; /* Semua bumbu jadi hijau */
+}
+
+/* Class: Bahan Terlarang (Coba kita timpa hijaunya) */
+.kotak-profil .bahan-terlarang {
+    color: red;
+    font-weight: bold;
+}
